@@ -42,9 +42,17 @@ a {
 	text-decoration: none;
 }
 
+.box-container {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	margin: 5% 35%;
+
 .box {
-	margin: auto;
-	padding: 10px 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 10px 20px 25px 20px;
 	background: white;
 	box-shadow: 7px 7px black;
 	border: 1px solid black;

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import NavBar from "@/components/navbar";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -23,8 +24,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
-    </html>
+	<>
+		<html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+		  <body>
+		  	<NavBar/>
+			{children}
+		  </body>
+		</html>
+	</>
   );
 }
