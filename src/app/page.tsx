@@ -1,7 +1,9 @@
+import NavBar from '@/components/navbar';
 import Image from 'next/image'
 
 export default function Home() {
-	return (
+	return <>
+		<NavBar/>
 		<div className='box-container'>
 			<div className="box">
 				<h1>welcome to my website!</h1>
@@ -16,5 +18,5 @@ export default function Home() {
 				projects that i'm working on.</p>
 			</div>
 		</div>
-	);
+	</>;
 }
