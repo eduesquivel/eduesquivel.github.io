@@ -1,12 +1,11 @@
-import NavBar from '@/components/navbar';
 import Image from 'next/image'
+// import NavBar from '@/components/navbar';
 
 export default function Home() {
 	return <>
-		<NavBar/>
 		<div className='box-container'>
 			<div className="box">
-				<h1>welcome to my website!</h1>
+				<h1>eduesquivel's website</h1>
 				<Image
 					src='/warenes.jpeg'
 					width={400}
@@ -14,8 +13,13 @@ export default function Home() {
 					alt='gatos'
 					style={{margin: 'auto'}}
 				/>
-				<p>you can start by reading a bit about me, or take a look at the
-				projects that i'm working on.</p>
+				<p>
+					Hello! I'm a chilean Software Engineer with an interest in low-level
+					systems programming and compilers.
+				</p>
+				<p>
+					
+				</p>
 			</div>
 		</div>
 	</>;

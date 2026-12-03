@@ -1,6 +1,6 @@
 :root {
-  --primary-color: #bead91;
-  --text-color: black;
+  --primary-color: #0a0a0a;
+  --text-color: #f5f5f5;
 }
 
 /* @media (prefers-color-scheme: dark) { */
@@ -26,16 +26,17 @@ body {
   flex-direction: column;
   color: var(--text-color);
   background: var(--primary-color);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+	/* letter-spacing: 0.1em; */
+  /* font-family: Arial, Helvetica, sans-serif; */
+  /* -webkit-font-smoothing: antialiased; */
+  /* -moz-osx-font-smoothing: grayscale; */
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
+/* * { */
+/*   box-sizing: border-box; */
+/*   padding: 0; */
+/*   margin: 0; */
+/* } */
 
 a {
 	color: inherit;
@@ -46,23 +47,22 @@ a {
 	display: flex;
 	flex-direction: column;
 	gap: 40px;
-	margin: 5% 35%;
+	margin-inline: auto;
+	/* margin: 0 35% 5% 35%; */
+	max-width: 80ch;
 
 .box {
 	display: flex;
 	flex-direction: column;
 	gap: 12px;
 	padding: 10px 20px 25px 20px;
-	background: white;
-	box-shadow: 7px 7px black;
-	border: 1px solid black;
 }
 
 .box h1 {
-	font-size: 28px;
+	font-size: 35px;
 	line-height: 1.4;
-	font-weight: 600;
-	letter-spacing: 0.08em;
+	font-weight: 400;
+	/* letter-spacing: 0.1em; */
 	
 
 /* @media (prefers-color-scheme: dark) { */
