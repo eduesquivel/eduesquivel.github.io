@@ -43,6 +43,10 @@ a {
 	text-decoration: none;
 }
 
+p {
+	margin: 8px 0 0;
+}
+
 .box-container {
 	display: flex;
 	flex-direction: column;

@@ -11,14 +11,21 @@ export default function Home() {
 					width={400}
 					height={500}
 					alt='gatos'
-					style={{margin: 'auto'}}
+					style={{margin: '0px auto 12px'}}
 				/>
 				<p>
-					Hello! I'm a chilean Software Engineer with an interest in low-level
-					systems programming and compilers.
+				hello. i'm a software engineer based in chile, with an interest in systems
+				programming. i care deeply about craft and find joy
+				in doing high-quality, well-thought-out work.
 				</p>
 				<p>
-					
+				right now, i'm mostly interested in languages and compilers so i'm building a rust
+				lexer in rust. 
+				</p>
+				<p>
+				on my free time, i enjoy cycling, football, and strength training. i've also been
+				thinking about getting into a martial art such as kickboxing or mma, but i haven't
+				really found the time.
 				</p>
 			</div>
 		</div>
