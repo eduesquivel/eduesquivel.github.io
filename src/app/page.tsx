@@ -27,6 +27,12 @@ export default function Home() {
 				thinking about getting into a martial art such as kickboxing or mma, but i haven't
 				really found the time.
 				</p>
+				<p>
+				you can check out my github profile <a href="https://github.com/eduesquivel">here</a>.
+				</p>
+				<p>
+				contact me via <a href="mailto:eaesquivel@uc.cl">eaesquivel@uc.cl</a>.
+				</p>
 			</div>
 		</div>
 	</>;
